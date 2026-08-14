@@ -1,0 +1,518 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Real Madrid C.F. — Rasmiy veb-sayt</title>
+  <meta name="description" content="Real Madrid Club de Fútbol — Rasmiy veb-sayt. Yangiliklar, o'yinlar, tarkib va sovrinlar." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+
+      <button class="hamburger" id="hamburger" aria-label="Menyuni ochish" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="header-left">
+        <a href="#" class="logo" aria-label="Real Madrid bosh sahifa">
+          <!-- Real Madrid gerbi -->
+          <svg viewBox="0 0 120 140" xmlns="http://www.w3.org/2000/svg" class="crest" role="img" aria-label="Real Madrid gerbi">
+            <path d="M22 40 L22 26 L36 33 L46 20 L54 30 L62 18 L70 30 L80 22 L94 33 L94 40 Z" fill="#FEBE10"/>
+            <rect x="20" y="40" width="76" height="6" rx="2" fill="#FEBE10"/>
+            <path d="M60 44 C 36 44 28 62 28 80 C 28 102 46 122 60 128 C 74 122 92 102 92 80 C 92 62 84 44 60 44 Z" fill="#0A1F44"/>
+            <path d="M60 50 C 40 50 34 65 34 80 C 34 99 49 117 60 122 C 71 117 86 99 86 80 C 86 65 80 50 60 50 Z" fill="none" stroke="#FEBE10" stroke-width="2.5"/>
+            <path d="M60 50 L41 80 L47 119" stroke="#FEBE10" stroke-width="2.5" fill="none"/>
+            <path d="M60 50 L79 80 L73 119" stroke="#FEBE10" stroke-width="2.5" fill="none"/>
+            <text x="60" y="98" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-weight="bold" font-size="30" fill="#FFFFFF">RM</text>
+          </svg>
+        </a>
+        <!-- 15 kubok belgisi -->
+        <span class="badge-15" title="15 Yevropa kubogi">15</span>
+      </div>
+
+      <nav class="main-nav" id="mainNav" aria-label="Asosiy menyu">
+        <ul>
+          <li><a href="#news">Madridistas</a></li>
+          <li><a href="#bernabeu">Tickets</a></li>
+          <li><a href="#bernabeu">Hospitality</a></li>
+          <li><a href="#bernabeu">Tour</a></li>
+          <li><a href="#shop">Shop</a></li>
+          <li><a href="#news">RM Play</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-right">
+        <span class="partner-emirates">Emirates</span>
+        <svg viewBox="0 0 26 20" class="adidas-logo" aria-label="adidas">
+          <polygon points="4,20 7.5,20 13,2 9.5,2"/>
+          <polygon points="10.5,20 14,20 19.5,2 16,2"/>
+          <polygon points="17,20 20.5,20 26,2 22.5,2"/>
+        </svg>
+        <button class="icon-btn" aria-label="Ko'proq">
+          <svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="1.8"/><circle cx="12" cy="12" r="1.8"/><circle cx="19" cy="12" r="1.8"/></svg>
+        </button>
+        <a href="#" class="btn-signin">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21 C4 16 8 14 12 14 C16 14 20 16 20 21"/></svg>
+          Sign in
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <div class="container">
+      <div class="hero-card">
+        <div class="hero-media">
+          <div class="pitch-stripes"></div>
+          <div class="hero-ball">
+            <svg viewBox="0 0 80 80">
+              <circle cx="40" cy="40" r="26" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.9"/>
+              <path d="M40 14 L34 27 L21 30 L28 40 L24 53 L36 51 L40 63 L44 51 L56 53 L52 40 L59 30 L46 27 Z" fill="none" stroke="#ffffff" stroke-width="3" opacity="0.9"/>
+            </svg>
+          </div>
+          <span class="chip">Asosiy jamoa</span>
+          <span class="jersey-sponsor">Emirates</span>
+        </div>
+        <div class="hero-text">
+          <span class="hero-kicker">Mavsumoldi tayyorgarlik</span>
+          <h1>Real Madrid mavsumga<br/>tayyorgarlikni davom ettirmoqda</h1>
+          <p>Jamoamiz yangi mavsum oldidan mashg'ulotlarni jadal davom ettirmoqda. Navbatdagi o'yin — 23-avgust kuni Santyaqo Bernabeuda.</p>
+          <a href="#news" class="hero-link">Batafsil
+            <svg viewBox="0 0 24 24"><path d="M5 12 H19 M13 6 L19 12 L13 18"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ YANGILIKLAR ============ -->
+  <section class="section news" id="news">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">So'nggi yangiliklar</h2>
+        <div class="tabs" id="newsTabs">
+          <button class="tab active" data-tab="all">Barchasi</button>
+          <button class="tab" data-tab="football">Futbol</button>
+          <button class="tab" data-tab="basketball">Basketbol</button>
+          <button class="tab" data-tab="club">Klub</button>
+        </div>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+        <article class="news-card" data-category="football">
+          <div class="news-media media-blue">
+            <svg viewBox="0 0 80 80" class="media-icon"><use href="#icon-ball"></use></svg>
+            <span class="chip">Futbol</span>
+          </div>
+          <div class="news-body">
+            <time datetime="2026-08-12">2026-yil 12-avgust</time>
+            <h3><a href="#">Anchelotti: "Yangi mavsumga tayyormiz"</a></h3>
+            <p>Murabbiy Santyaqo Bernabeudagi LaLiga ochilish o'yini haqida gapirdi.</p>
+          </div>
+        </article>
+
+        <article class="news-card" data-category="football">
+          <div class="news-media media-gold">
+            <svg viewBox="0 0 80 80" class="media-icon"><use href="#icon-trophy"></use></svg>
+            <span class="chip">Asosiy jamoa</span>
+          </div>
+          <div class="news-body">
+            <time datetime="2026-08-11">2026-yil 11-avgust</time>
+            <h3><a href="#">Bellingem mavsumoldi finalida porladi</a></h3>
+            <p>Ingliz yarim himoyachisi so'nggi o'rtoqlik o'yinida ikkita gol urdi.</p>
+          </div>
+        </article>
+
+        <article class="news-card" data-category="basketball">
+          <div class="news-media media-navy">
+            <svg viewBox="0 0 80 80" class="media-icon"><use href="#icon-basket"></use></svg>
+            <span class="chip">Basketbol</span>
+          </div>
+          <div class="news-body">
+            <time datetime="2026-08-10">2026-yil 10-avgust</time>
+            <h3><a href="#">Real Madrid basketboli yangi futbolchilarni taqdim etdi</a></h3>
+            <p>Jamoa yangilangan tarkib bilan EuroLeague chempionligini himoya qilmoqchi.</p>
+          </div>
+        </article>
+
+        <article class="news-card" data-category="club">
+          <div class="news-media media-gold">
+            <svg viewBox="0 0 80 80" class="media-icon"><use href="#icon-stadium"></use></svg>
+            <span class="chip">Klub</span>
+          </div>
+          <div class="news-body">
+            <time datetime="2026-08-09">2026-yil 9-avgust</time>
+            <h3><a href="#">Bernabeu yangi mavsumga eshiklarini ochdi</a></h3>
+            <p>Mavsumning ilk uy o'yinlari uchun chiptalar a'zolar uchun sotuvga chiqdi.</p>
+          </div>
+        </article>
+
+        <article class="news-card" data-category="football">
+          <div class="news-media media-navy">
+            <svg viewBox="0 0 80 80" class="media-icon"><use href="#icon-ball"></use></svg>
+            <span class="chip">Futbol</span>
+          </div>
+          <div class="news-body">
+            <time datetime="2026-08-08">2026-yil 8-avgust</time>
+            <h3><a href="#">Valverde 2029-yilgacha yangi shartnoma imzoladi</a></h3>
+            <p>Urugvaylik yarim himoyachi kelajagini Real Madrid bilan bog'ladi.</p>
+          </div>
+        </article>
+
+        <article class="news-card" data-category="club">
+          <div class="news-media media-blue">
+            <svg viewBox="0 0 80 80" class="media-icon"><use href="#icon-fans"></use></svg>
+            <span class="chip">Muxlislar</span>
+          </div>
+          <div class="news-body">
+            <time datetime="2026-08-07">2026-yil 7-avgust</time>
+            <h3><a href="#">Madridismo 124 yillik tarixni nishonlaydi</a></h3>
+            <p>Klub yubileyi munosabati bilan maxsus kontent va tabriklar.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="center"><a href="#" class="btn btn-outline">Barcha yangiliklar</a></div>
+    </div>
+  </section>
+
+  <!-- ============ NAVBATDAGI O'YIN / COUNTDOWN ============ -->
+  <section class="section match-section" id="next-match">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Navbatdagi o'yin</h2>
+        <span class="section-note">LaLiga EA Sports · 1-tur</span>
+      </div>
+      <div class="match-card">
+        <div class="match-teams">
+          <div class="team">
+            <svg viewBox="0 0 120 140" class="team-crest"><use href="#crest-rm"></use></svg>
+            <span class="team-name">Real Madrid</span>
+          </div>
+          <div class="countdown" id="countdown">
+            <div class="cd-item"><span class="cd-num" id="cdDays">00</span><span class="cd-label">Kun</span></div>
+            <div class="cd-item"><span class="cd-num" id="cdHours">00</span><span class="cd-label">Soat</span></div>
+            <div class="cd-item"><span class="cd-num" id="cdMins">00</span><span class="cd-label">Daq</span></div>
+            <div class="cd-item"><span class="cd-num" id="cdSecs">00</span><span class="cd-label">Sek</span></div>
+          </div>
+          <div class="team">
+            <svg viewBox="0 0 120 140" class="team-crest"><use href="#crest-barca"></use></svg>
+            <span class="team-name">FC Barcelona</span>
+          </div>
+        </div>
+        <div class="match-meta-row">
+          <p class="match-meta">
+            <svg viewBox="0 0 24 24" class="mini-icon"><use href="#icon-calendar"></use></svg>
+            Yakshanba, 2026-yil 23-avgust · 21:00
+          </p>
+          <p class="match-meta">
+            <svg viewBox="0 0 24 24" class="mini-icon"><use href="#icon-pin"></use></svg>
+            Santyaqo Bernabeu stadioni, Madrid
+          </p>
+          <a href="#bernabeu" class="btn btn-gold">Chipta olish</a>
+        </div>
+      </div>
+
+      <!-- So'nggi natijalar -->
+      <div class="results-row">
+        <h3 class="results-title">So'nggi natijalar</h3>
+        <div class="results-grid">
+          <div class="result-item">
+            <span class="r-team">Real Madrid</span><span class="r-score">4<span class="r-dash">–</span>1</span><span class="r-team r-away">FC Salzburg</span>
+          </div>
+          <div class="result-item">
+            <span class="r-team">Real Madrid</span><span class="r-score">2<span class="r-dash">–</span>1</span><span class="r-team r-away">Chelsea</span>
+          </div>
+          <div class="result-item">
+            <span class="r-team">Real Madrid</span><span class="r-score">3<span class="r-dash">–</span>0</span><span class="r-team r-away">FC Porto</span>
+          </div>
+          <div class="result-item">
+            <span class="r-team">Real Madrid</span><span class="r-score">1<span class="r-dash">–</span>0</span><span class="r-team r-away">AC Milan</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TURNIR JADVALI ============ -->
+  <section class="section standings" id="standings">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">LaLiga turnir jadvali</h2>
+        <span class="section-note">Mavsum 2026/27 · 1-tur</span>
+      </div>
+      <div class="table-wrap">
+        <table class="standings-table">
+          <thead>
+            <tr><th>#</th><th>Jamoa</th><th>O'</th><th>G'</th><th>D</th><th>M</th><th>TF</th><th>Ochko</th></tr>
+          </thead>
+          <tbody>
+            <tr class="row-rm"><td>1</td><td><span class="team-cell"><span class="mini-crest crest-rm-mini"></span>Real Madrid</span></td><td>1</td><td>1</td><td>0</td><td>0</td><td>+3</td><td class="pts">3</td></tr>
+            <tr><td>2</td><td><span class="team-cell"><span class="mini-crest crest-barca-mini"></span>FC Barcelona</span></td><td>1</td><td>1</td><td>0</td><td>0</td><td>+2</td><td class="pts">3</td></tr>
+            <tr><td>3</td><td><span class="team-cell"><span class="mini-crest crest-atm-mini"></span>Atletiko Madrid</span></td><td>1</td><td>1</td><td>0</td><td>0</td><td>+1</td><td class="pts">3</td></tr>
+            <tr><td>4</td><td><span class="team-cell"><span class="mini-crest crest-ath-mini"></span>Athletic Club</span></td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td class="pts">1</td></tr>
+            <tr><td>5</td><td><span class="team-cell"><span class="mini-crest crest-sev-mini"></span>Sevilya FC</span></td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td><td class="pts">1</td></tr>
+            <tr><td>6</td><td><span class="team-cell"><span class="mini-crest crest-val-mini"></span>Valensiya CF</span></td><td>1</td><td>0</td><td>0</td><td>1</td><td>-1</td><td class="pts">0</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TARKIB ============ -->
+  <section class="section squad" id="squad">
+    <div class="container">
+      <div class="section-head">
+        <h2 class="section-title">Asosiy jamoa tarkibi</h2>
+        <a href="#" class="btn btn-outline btn-sm">To'liq tarkib</a>
+      </div>
+      <div class="squad-grid">
+        <div class="player-card"><span class="p-num">1</span><span class="p-init">TC</span><div class="p-info"><span class="p-name">Kurtua</span><span class="p-pos">Darvozabon</span></div></div>
+        <div class="player-card"><span class="p-num">2</span><span class="p-init">DC</span><div class="p-info"><span class="p-name">Karvaal</span><span class="p-pos">Himoyachi</span></div></div>
+        <div class="player-card"><span class="p-num">3</span><span class="p-init">EM</span><div class="p-info"><span class="p-name">Militao</span><span class="p-pos">Himoyachi</span></div></div>
+        <div class="player-card"><span class="p-num">4</span><span class="p-init">DA</span><div class="p-info"><span class="p-name">Alaba</span><span class="p-pos">Himoyachi</span></div></div>
+        <div class="player-card"><span class="p-num">5</span><span class="p-init">JB</span><div class="p-info"><span class="p-name">Bellingem</span><span class="p-pos">Yarim himoyachi</span></div></div>
+        <div class="player-card"><span class="p-num">7</span><span class="p-init">VJ</span><div class="p-info"><span class="p-name">Vinisius Junior</span><span class="p-pos">Hujumchi</span></div></div>
+        <div class="player-card"><span class="p-num">9</span><span class="p-init">KM</span><div class="p-info"><span class="p-name">Mbappe</span><span class="p-pos">Hujumchi</span></div></div>
+        <div class="player-card"><span class="p-num">10</span><span class="p-init">LM</span><div class="p-info"><span class="p-name">Modrich</span><span class="p-pos">Yarim himoyachi</span></div></div>
+        <div class="player-card"><span class="p-num">11</span><span class="p-init">RR</span><div class="p-info"><span class="p-name">Rodrigo</span><span class="p-pos">Hujumchi</span></div></div>
+        <div class="player-card"><span class="p-num">12</span><span class="p-init">EC</span><div class="p-info"><span class="p-name">Kamavinga</span><span class="p-pos">Yarim himoyachi</span></div></div>
+        <div class="player-card"><span class="p-num">14</span><span class="p-init">AT</span><div class="p-info"><span class="p-name">Chuameni</span><span class="p-pos">Yarim himoyachi</span></div></div>
+        <div class="player-card"><span class="p-num">15</span><span class="p-init">FV</span><div class="p-info"><span class="p-name">Valverde</span><span class="p-pos">Yarim himoyachi</span></div></div>
+        <div class="player-card"><span class="p-num">16</span><span class="p-init">EE</span><div class="p-info"><span class="p-name">Endrik</span><span class="p-pos">Hujumchi</span></div></div>
+        <div class="player-card"><span class="p-num">22</span><span class="p-init">AR</span><div class="p-info"><span class="p-name">Rudiger</span><span class="p-pos">Himoyachi</span></div></div>
+        <div class="player-card"><span class="p-num">23</span><span class="p-init">FM</span><div class="p-info"><span class="p-name">Mendi</span><span class="p-pos">Himoyachi</span></div></div>
+        <div class="player-card"><span class="p-num">21</span><span class="p-init">BD</span><div class="p-info"><span class="p-name">Brahim Dias</span><span class="p-pos">Hujumchi</span></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SOVRINLAR ============ -->
+  <section class="section trophies" id="trophies">
+    <div class="container">
+      <div class="section-head center-head">
+        <h2 class="section-title">Dunyoning eng muvaffaqiyatli klubi</h2>
+        <p class="section-sub">126 yillik tarix, ehtiros va shon-shuhrat</p>
+      </div>
+      <div class="stats-row">
+        <div class="stat">
+          <svg viewBox="0 0 80 80" class="stat-icon"><use href="#icon-trophy"></use></svg>
+          <span class="stat-num">15</span>
+          <span class="stat-label">Yevropa kuboklari</span>
+        </div>
+        <div class="stat">
+          <svg viewBox="0 0 80 80" class="stat-icon"><use href="#icon-shield"></use></svg>
+          <span class="stat-num">36</span>
+          <span class="stat-label">LaLiga chempionligi</span>
+        </div>
+        <div class="stat">
+          <svg viewBox="0 0 80 80" class="stat-icon"><use href="#icon-crown"></use></svg>
+          <span class="stat-num">20</span>
+          <span class="stat-label">Qirol kubogi</span>
+        </div>
+        <div class="stat">
+          <svg viewBox="0 0 80 80" class="stat-icon"><use href="#icon-world"></use></svg>
+          <span class="stat-num">5</span>
+          <span class="stat-label">Jahon klublar kubogi</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SHOP / BERNABEU ============ -->
+  <section class="bernabeu" id="shop">
+    <div class="bernabeu-bg"></div>
+    <div class="container bernabeu-content">
+      <span class="chip chip-gold">Santyaqo Bernabeu</span>
+      <h2>Futbol ibodatxonasini his eting</h2>
+      <p>Dunyoning eng mashhur stadioniga tashrif buyuring. Madrid qalbida sizni ekskursiyalar, o'yinlar va noyob tajribalar kutmoqda.</p>
+      <div class="bernabeu-actions">
+        <a href="#" class="btn btn-gold">Chipta olish</a>
+        <a href="#" class="btn btn-white">Stadion ekskursiyasi</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ HAMKORLAR ============ -->
+  <section class="partners" id="partners">
+    <div class="container">
+      <h3 class="partners-title">Rasmiy hamkorlar</h3>
+      <div class="partners-row">
+        <span class="partner emirates">Emirates</span>
+        <span class="partner adidas">adidas</span>
+        <span class="partner movistar">Movistar</span>
+        <span class="partner mahou">MAHOU</span>
+        <span class="partner bmw">BMW</span>
+        <span class="partner ea">EA SPORTS</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <svg viewBox="0 0 120 140" class="crest crest-footer" role="img" aria-label="Real Madrid gerbi">
+            <use href="#crest-rm"></use>
+          </svg>
+          <p>Real Madrid Club de Fútbol<br/>1902-yilda tashkil etilgan · Madrid, Ispaniya</p>
+          <div class="socials">
+            <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><use href="#icon-instagram"></use></svg></a>
+            <a href="#" aria-label="X / Twitter"><svg viewBox="0 0 24 24"><use href="#icon-x"></use></svg></a>
+            <a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24"><use href="#icon-youtube"></use></svg></a>
+            <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24"><use href="#icon-facebook"></use></svg></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Klub</h4>
+          <ul>
+            <li><a href="#trophies">Tarix</a></li>
+            <li><a href="#bernabeu">Stadion</a></li>
+            <li><a href="#squad">Asosiy jamoa</a></li>
+            <li><a href="#news">Yangiliklar</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Futbol</h4>
+          <ul>
+            <li><a href="#squad">Tarkib</a></li>
+            <li><a href="#next-match">O'yinlar</a></li>
+            <li><a href="#standings">Jadval</a></li>
+            <li><a href="#trophies">Sovrinlar</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Muxlislar</h4>
+          <ul>
+            <li><a href="#">A'zolik</a></li>
+            <li><a href="#bernabeu">Chiptalar</a></li>
+            <li><a href="#shop">Rasmiy do'kon</a></li>
+            <li><a href="#">Muxlislar zonasi</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Real Madrid C.F. — Maktab loyihasi, ta'lim maqsadida yaratildi.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ SVG SIMVOLLAR ============ -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <defs>
+      <!-- RM gerbi (to'liq) -->
+      <g id="crest-rm">
+        <path d="M22 40 L22 26 L36 33 L46 20 L54 30 L62 18 L70 30 L80 22 L94 33 L94 40 Z" fill="#FEBE10"/>
+        <rect x="20" y="40" width="76" height="6" rx="2" fill="#FEBE10"/>
+        <path d="M60 44 C 36 44 28 62 28 80 C 28 102 46 122 60 128 C 74 122 92 102 92 80 C 92 62 84 44 60 44 Z" fill="#0A1F44"/>
+        <path d="M60 50 C 40 50 34 65 34 80 C 34 99 49 117 60 122 C 71 117 86 99 86 80 C 86 65 80 50 60 50 Z" fill="none" stroke="#FEBE10" stroke-width="2.5"/>
+        <path d="M60 50 L41 80 L47 119" stroke="#FEBE10" stroke-width="2.5" fill="none"/>
+        <path d="M60 50 L79 80 L73 119" stroke="#FEBE10" stroke-width="2.5" fill="none"/>
+        <text x="60" y="98" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-weight="bold" font-size="30" fill="#FFFFFF">RM</text>
+      </g>
+
+      <!-- Barca gerbi -->
+      <g id="crest-barca">
+        <path d="M60 30 C 40 30 32 45 32 58 C 32 78 47 100 60 106 C 73 100 88 78 88 58 C 88 45 80 30 60 30 Z" fill="#A50044"/>
+        <path d="M60 30 C 47 30 40 43 40 58 C 40 66 43 76 48 84 L60 106 L72 84 C 77 76 80 66 80 58 C 80 43 73 30 60 30 Z" fill="#004D98"/>
+        <rect x="43" y="52" width="34" height="16" rx="2" fill="#FEBE10"/>
+        <text x="60" y="65" text-anchor="middle" font-family="Georgia, serif" font-weight="bold" font-size="13" fill="#A50044">FCB</text>
+        <path d="M60 30 C 40 30 32 45 32 58 C 32 78 47 100 60 106 C 73 100 88 78 88 58 C 88 45 80 30 60 30 Z" fill="none" stroke="#FEBE10" stroke-width="2.5"/>
+      </g>
+
+      <!-- Futbol to'pi -->
+      <g id="icon-ball">
+        <circle cx="40" cy="40" r="26" fill="none" stroke="currentColor" stroke-width="3"/>
+        <path d="M40 14 L34 27 L21 30 L28 40 L24 53 L36 51 L40 63 L44 51 L56 53 L52 40 L59 30 L46 27 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+      </g>
+
+      <!-- Kubok -->
+      <g id="icon-trophy">
+        <path d="M30 18 H50 M32 18 V30 H48 V18" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+        <path d="M34 24 H26 C26 32 30 36 34 36 M46 24 H54 C54 32 50 36 46 36" fill="none" stroke="currentColor" stroke-width="3.5"/>
+        <rect x="35" y="36" width="10" height="14" fill="none" stroke="currentColor" stroke-width="3.5"/>
+        <path d="M40 50 V58 M34 64 H46" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+
+      <!-- Basketbol -->
+      <g id="icon-basket">
+        <circle cx="40" cy="40" r="26" fill="none" stroke="currentColor" stroke-width="3"/>
+        <path d="M40 14 V66 M18 29 C28 33 30 47 21 52 M62 29 C52 33 50 47 59 52" fill="none" stroke="currentColor" stroke-width="3"/>
+      </g>
+
+      <!-- Stadion -->
+      <g id="icon-stadium">
+        <path d="M18 46 C 18 30 28 22 40 22 C 52 22 62 30 62 46" fill="none" stroke="currentColor" stroke-width="3.5"/>
+        <path d="M18 46 H62 V66 H18 Z" fill="none" stroke="currentColor" stroke-width="3.5"/>
+        <path d="M26 46 V60 M34 46 V60 M46 46 V60 M54 46 V60" stroke="currentColor" stroke-width="3"/>
+      </g>
+
+      <!-- Muxlislar -->
+      <g id="icon-fans">
+        <circle cx="28" cy="26" r="9" fill="none" stroke="currentColor" stroke-width="3"/>
+        <circle cx="52" cy="26" r="9" fill="none" stroke="currentColor" stroke-width="3"/>
+        <path d="M18 52 C18 42 24 38 30 38 M46 38 C52 38 58 42 58 52 V62 H18 Z" fill="none" stroke="currentColor" stroke-width="3"/>
+      </g>
+
+      <!-- Kalendar -->
+      <g id="icon-calendar">
+        <rect x="4" y="6" width="16" height="15" rx="2" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M4 11 H20 M8 3 V8 M16 3 V8" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      </g>
+
+      <!-- Joy belgisi -->
+      <g id="icon-pin">
+        <path d="M12 3 C7 3 4 6.5 4 10.5 C4 16 12 21 12 21 C12 21 20 16 20 10.5 C20 6.5 17 3 12 3 Z" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="12" cy="10" r="2.5" fill="currentColor"/>
+      </g>
+
+      <!-- Qalqon -->
+      <g id="icon-shield">
+        <path d="M40 10 L14 20 V38 C14 54 26 64 40 70 C54 64 66 54 66 38 V20 Z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/>
+        <path d="M28 38 L36 46 L52 30" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Toj -->
+      <g id="icon-crown">
+        <path d="M14 26 L14 14 L24 20 L32 10 L40 20 L48 10 L56 20 L66 14 L66 26 Z" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/>
+        <path d="M14 26 V36 H66 V26" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round"/>
+      </g>
+
+      <!-- Globus -->
+      <g id="icon-world">
+        <circle cx="40" cy="40" r="28" fill="none" stroke="currentColor" stroke-width="3"/>
+        <ellipse cx="40" cy="40" rx="12" ry="28" fill="none" stroke="currentColor" stroke-width="3"/>
+        <path d="M14 40 H66 M16 28 H64 M16 52 H64" stroke="currentColor" stroke-width="3"/>
+      </g>
+
+      <!-- Ijtimoiy tarmoqlar -->
+      <g id="icon-instagram">
+        <rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/>
+        <circle cx="17" cy="7" r="1.3" fill="currentColor"/>
+      </g>
+      <g id="icon-x">
+        <path d="M4 4 L20 20 M20 4 L4 20" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+      </g>
+      <g id="icon-youtube">
+        <rect x="3" y="6" width="18" height="13" rx="3.5" fill="none" stroke="currentColor" stroke-width="2"/>
+        <path d="M10.5 9.5 V15.5 L15.5 12.5 Z" fill="currentColor"/>
+      </g>
+      <g id="icon-facebook">
+        <path d="M14 21 V13 H17 L17.5 9.5 H14 V7.5 C14 6.5 14.5 6 15.8 6 H17.5 V3 C17.2 3 16.2 2.9 15 2.9 C12.5 2.9 11 4.3 11 7 V9.5 H8 V13 H11 V21 Z" fill="currentColor"/>
+      </g>
+    </defs>
+  </svg>
+
+  <script src="main.js"></script>
+</body>
+</html>
